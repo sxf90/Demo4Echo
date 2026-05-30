@@ -1,0 +1,22 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+  token: "123456"
+
+asr:
+  provider: "dashscope"
+  api_key: "sk-xxx"
+
+llm:
+  provider: "dashscope"          # dashscope / deepseek
+  model: "qwen-turbo"           # qwen-turbo / qwen-plus / deepseek-chat
+  api_key: ""                   # 留空则使用 asr.api_key
+  system_prompt: "你是桌面机器人Echo，请简短回复。"
+
+tts:
+  provider: "edge-tts"           # edge-tts / cosyvoice
+  voice: "zh-CN-XiaoxiaoNeural"  # Edge TTS 音色
+  api_key: ""                    # edge-tts 不需要；cosyvoice 使用 asr.api_key
+
+intent:
+  model: "qwen-turbo"           # 意图识别模型

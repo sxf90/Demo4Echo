@@ -1,0 +1,436 @@
+[2026-05-29 11:29:32][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 11:29:44][INFO] Client connected
+[2026-05-29 11:29:44][INFO] Authentication successful
+[2026-05-29 11:29:49][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 11:29:49][INFO] Registered function: robot_move
+[2026-05-29 11:29:49][INFO] Client idle, services reset
+[2026-05-29 11:29:54][INFO] Client speaking
+[2026-05-29 11:29:56][INFO] Client listening
+[2026-05-29 11:29:57][INFO] Audio frame: len=640, rms=26.0, max=78
+[2026-05-29 11:29:58][INFO] Audio frame: len=640, rms=29.8, max=71
+[2026-05-29 11:29:59][INFO] Audio frame: len=640, rms=27.0, max=71
+[2026-05-29 11:30:00][INFO] Audio frame: len=640, rms=32.1, max=78
+[2026-05-29 11:30:00][INFO] VAD: no speech for 3040 ms
+[2026-05-29 11:30:00][INFO] VAD: no speech
+[2026-05-29 11:30:00][INFO] Client idle, services reset
+[2026-05-29 11:30:20][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 11:30:20][INFO] Client disconnected
+[2026-05-29 11:30:47][INFO] Server stopped.
+[2026-05-29 11:30:47][INFO] Interrupted by user
+[2026-05-29 11:48:51][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 11:49:58][INFO] Client connected
+[2026-05-29 11:49:58][INFO] Authentication successful
+[2026-05-29 11:50:03][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 11:50:03][INFO] Registered function: robot_move
+[2026-05-29 11:50:03][INFO] Client idle, services reset
+[2026-05-29 11:50:41][INFO] Client speaking
+[2026-05-29 11:50:44][INFO] Client listening
+[2026-05-29 11:50:45][INFO] Audio frame: len=640, rms=62.1, max=205
+[2026-05-29 11:50:45][INFO] VAD: speech detected, energy=171.0 (threshold=100)
+[2026-05-29 11:50:45][INFO] Audio frame: len=640, rms=93.1, max=365
+[2026-05-29 11:50:47][INFO] Audio frame: len=640, rms=30.1, max=78
+[2026-05-29 11:50:47][INFO] VAD: speech ended at 1720 ms
+[2026-05-29 11:50:47][WARNING] Recognition API failed: Recognition.call() missing 2 required positional arguments: 'self' and 'file', trying alternative...
+[2026-05-29 11:50:47][ERROR] ASR HTTP error: 400 {"request_id":"7953ff0c-9151-9dcd-9de4-d8d67a398435","code":"InvalidParameter","message":"input must contain file_urls"}
+[2026-05-29 11:50:47][INFO] Client idle, services reset
+[2026-05-29 11:50:56][INFO] Client speaking
+[2026-05-29 11:50:58][INFO] Client listening
+[2026-05-29 11:50:59][INFO] VAD: speech detected, energy=213.7 (threshold=100)
+[2026-05-29 11:50:59][INFO] Audio frame: len=640, rms=14.5, max=49
+[2026-05-29 11:51:00][INFO] Audio frame: len=640, rms=12.8, max=41
+[2026-05-29 11:51:01][INFO] VAD: speech detected, energy=126.2 (threshold=100)
+[2026-05-29 11:51:01][INFO] Audio frame: len=640, rms=371.4, max=1347
+[2026-05-29 11:51:02][INFO] Audio frame: len=640, rms=190.9, max=494
+[2026-05-29 11:51:03][INFO] Audio frame: len=640, rms=200.7, max=487
+[2026-05-29 11:51:04][INFO] Audio frame: len=640, rms=79.8, max=319
+[2026-05-29 11:51:05][INFO] Audio frame: len=640, rms=603.9, max=1847
+[2026-05-29 11:51:06][INFO] Audio frame: len=640, rms=29.7, max=80
+[2026-05-29 11:51:07][INFO] Audio frame: len=640, rms=219.4, max=742
+[2026-05-29 11:51:08][INFO] Audio frame: len=640, rms=335.9, max=837
+[2026-05-29 11:51:09][INFO] VAD: speech ended at 9160 ms
+[2026-05-29 11:51:09][WARNING] Recognition API failed: Recognition.call() missing 2 required positional arguments: 'self' and 'file', trying alternative...
+[2026-05-29 11:51:10][ERROR] ASR HTTP error: 400 {"request_id":"d1b48e17-954f-9af4-b100-cd78ceabeee8","code":"InvalidParameter","message":"input must contain file_urls"}
+[2026-05-29 11:51:10][INFO] Client idle, services reset
+[2026-05-29 11:51:25][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 11:51:25][INFO] Client disconnected
+[2026-05-29 11:53:18][INFO] Server stopped.
+[2026-05-29 11:53:18][INFO] Interrupted by user
+[2026-05-29 11:53:31][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 11:54:13][INFO] Client connected
+[2026-05-29 11:54:13][INFO] Authentication successful
+[2026-05-29 11:54:18][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 11:54:18][INFO] Registered function: robot_move
+[2026-05-29 11:54:18][INFO] Client idle, services reset
+[2026-05-29 11:54:32][INFO] Client speaking
+[2026-05-29 11:54:34][INFO] Client listening
+[2026-05-29 11:54:35][INFO] Audio frame: len=640, rms=100.8, max=431
+[2026-05-29 11:54:35][INFO] VAD: speech detected, energy=100.8 (threshold=100)
+[2026-05-29 11:54:36][INFO] Audio frame: len=640, rms=131.7, max=420
+[2026-05-29 11:54:37][INFO] Audio frame: len=640, rms=27.0, max=86
+[2026-05-29 11:54:37][INFO] VAD: speech ended at 1560 ms
+[2026-05-29 11:54:39][INFO] Client idle, services reset
+[2026-05-29 11:54:47][INFO] Client speaking
+[2026-05-29 11:54:49][INFO] Client listening
+[2026-05-29 11:54:50][INFO] VAD: speech detected, energy=100.2 (threshold=100)
+[2026-05-29 11:54:51][INFO] Audio frame: len=640, rms=172.3, max=424
+[2026-05-29 11:54:52][INFO] Audio frame: len=640, rms=158.0, max=365
+[2026-05-29 11:54:53][INFO] VAD: speech ended at 2080 ms
+[2026-05-29 11:54:54][INFO] Client idle, services reset
+[2026-05-29 11:55:08][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 11:55:08][INFO] Client disconnected
+[2026-05-29 11:55:20][INFO] Server stopped.
+[2026-05-29 11:55:20][INFO] Interrupted by user
+[2026-05-29 12:08:54][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 12:09:15][INFO] Client connected
+[2026-05-29 12:09:15][INFO] Authentication successful
+[2026-05-29 12:09:20][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 12:09:20][INFO] Registered function: robot_move
+[2026-05-29 12:09:20][INFO] Client idle, services reset
+[2026-05-29 12:09:26][INFO] Client speaking
+[2026-05-29 12:09:29][INFO] Client listening
+[2026-05-29 12:09:30][INFO] Audio frame: len=640, rms=19.8, max=54
+[2026-05-29 12:09:31][INFO] Audio frame: len=640, rms=23.9, max=54
+[2026-05-29 12:09:32][INFO] Audio frame: len=640, rms=22.8, max=52
+[2026-05-29 12:09:33][INFO] Audio frame: len=640, rms=28.0, max=79
+[2026-05-29 12:09:33][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:09:33][INFO] VAD: no speech
+[2026-05-29 12:09:33][INFO] Client idle, services reset
+[2026-05-29 12:09:47][INFO] Client speaking
+[2026-05-29 12:09:49][INFO] Client listening
+[2026-05-29 12:09:51][INFO] Audio frame: len=640, rms=25.7, max=74
+[2026-05-29 12:09:52][INFO] Audio frame: len=640, rms=26.5, max=86
+[2026-05-29 12:09:52][INFO] VAD: speech detected, energy=118.9 (threshold=100)
+[2026-05-29 12:09:53][INFO] Audio frame: len=640, rms=40.5, max=132
+[2026-05-29 12:09:53][INFO] VAD: speech ended at 2640 ms
+[2026-05-29 12:09:53][INFO] ASR: starting recognition, buffer size=50560
+[2026-05-29 12:09:55][INFO] ASR: result = 'None'
+[2026-05-29 12:09:55][INFO] Client idle, services reset
+[2026-05-29 12:10:13][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 12:10:13][INFO] Client disconnected
+[2026-05-29 12:10:21][INFO] Server stopped.
+[2026-05-29 12:10:21][INFO] Interrupted by user
+[2026-05-29 12:17:40][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 12:17:47][INFO] Client connected
+[2026-05-29 12:17:47][INFO] Authentication successful
+[2026-05-29 12:17:52][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 12:17:52][INFO] Registered function: robot_move
+[2026-05-29 12:17:52][INFO] Client idle, services reset
+[2026-05-29 12:17:55][INFO] Client speaking
+[2026-05-29 12:17:57][INFO] Client listening
+[2026-05-29 12:17:58][INFO] Audio frame: len=640, rms=18.4, max=65
+[2026-05-29 12:17:59][INFO] Audio frame: len=640, rms=18.7, max=55
+[2026-05-29 12:18:00][INFO] Audio frame: len=640, rms=18.8, max=57
+[2026-05-29 12:18:01][INFO] Audio frame: len=640, rms=21.1, max=60
+[2026-05-29 12:18:01][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:18:01][INFO] VAD: no speech
+[2026-05-29 12:18:02][INFO] Client idle, services reset
+[2026-05-29 12:18:15][INFO] Client speaking
+[2026-05-29 12:18:17][INFO] Client listening
+[2026-05-29 12:18:18][INFO] VAD: speech detected, energy=216.9 (threshold=100)
+[2026-05-29 12:18:19][INFO] Audio frame: len=640, rms=21.1, max=55
+[2026-05-29 12:18:19][INFO] VAD: speech ended at 760 ms
+[2026-05-29 12:18:19][INFO] ASR: starting recognition, buffer size=20480
+[2026-05-29 12:18:20][INFO] ASR result: 什么时间
+[2026-05-29 12:18:20][INFO] ASR: result = '什么时间'
+[2026-05-29 12:18:20][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:18:20][INFO] ASR: 什么时间
+[2026-05-29 12:18:20][INFO] Client thinking
+[2026-05-29 12:18:20][INFO] [Intent] continue_chat
+[2026-05-29 12:18:22][INFO] Client speaking
+[2026-05-29 12:18:25][ERROR] Edge TTS error: No audio was received. Please verify that your parameters are correct.
+[2026-05-29 12:18:27][INFO] Client listening
+[2026-05-29 12:18:28][INFO] Audio frame: len=640, rms=19.4, max=62
+[2026-05-29 12:18:29][INFO] Audio frame: len=640, rms=23.1, max=50
+[2026-05-29 12:18:30][INFO] Audio frame: len=640, rms=18.4, max=56
+[2026-05-29 12:18:30][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:18:30][INFO] VAD: no speech
+[2026-05-29 12:18:30][INFO] Client idle, services reset
+[2026-05-29 12:18:33][INFO] Client speaking
+[2026-05-29 12:18:35][INFO] Client listening
+[2026-05-29 12:18:36][INFO] VAD: speech detected, energy=119.1 (threshold=100)
+[2026-05-29 12:18:37][INFO] Audio frame: len=640, rms=21.4, max=55
+[2026-05-29 12:18:37][INFO] VAD: speech ended at 520 ms
+[2026-05-29 12:18:37][INFO] ASR: starting recognition, buffer size=16640
+[2026-05-29 12:18:38][INFO] ASR result: 时间
+[2026-05-29 12:18:38][INFO] ASR: result = '时间'
+[2026-05-29 12:18:38][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:18:38][INFO] ASR: 时间
+[2026-05-29 12:18:38][INFO] Client thinking
+[2026-05-29 12:18:39][INFO] [Intent] continue_chat
+[2026-05-29 12:18:40][INFO] Client speaking
+[2026-05-29 12:18:50][INFO] Client listening
+[2026-05-29 12:18:52][INFO] Audio frame: len=640, rms=21.4, max=56
+[2026-05-29 12:18:52][INFO] VAD: speech detected, energy=105.5 (threshold=100)
+[2026-05-29 12:18:53][INFO] Audio frame: len=640, rms=961.5, max=5611
+[2026-05-29 12:18:54][INFO] Audio frame: len=640, rms=73.3, max=283
+[2026-05-29 12:18:55][INFO] Audio frame: len=640, rms=98.4, max=517
+[2026-05-29 12:18:55][INFO] VAD: speech ended at 3600 ms
+[2026-05-29 12:18:55][INFO] ASR: starting recognition, buffer size=65920
+[2026-05-29 12:18:56][INFO] ASR result: 这段音频的转录文字是：'我要查'
+[2026-05-29 12:18:56][INFO] ASR: result = '这段音频的转录文字是：'我要查''
+[2026-05-29 12:18:56][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:18:56][INFO] ASR: 这段音频的转录文字是：'我要查'
+[2026-05-29 12:18:56][INFO] Client thinking
+[2026-05-29 12:18:57][INFO] [Intent] continue_chat
+[2026-05-29 12:18:58][INFO] Client speaking
+[2026-05-29 12:18:59][ERROR] Edge TTS error: No audio was received. Please verify that your parameters are correct.
+[2026-05-29 12:19:04][INFO] Client listening
+[2026-05-29 12:19:05][INFO] VAD: speech detected, energy=103.7 (threshold=100)
+[2026-05-29 12:19:06][INFO] Audio frame: len=640, rms=38.8, max=131
+[2026-05-29 12:19:06][INFO] VAD: speech ended at 640 ms
+[2026-05-29 12:19:06][INFO] ASR: starting recognition, buffer size=18560
+[2026-05-29 12:19:07][INFO] ASR result: 这段音频的转录文字是 '。
+[2026-05-29 12:19:07][INFO] ASR: result = '这段音频的转录文字是 '。'
+[2026-05-29 12:19:07][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:19:07][INFO] ASR: 这段音频的转录文字是 '。
+[2026-05-29 12:19:07][INFO] Client thinking
+[2026-05-29 12:19:08][INFO] [Intent] continue_chat
+[2026-05-29 12:19:09][INFO] Client speaking
+[2026-05-29 12:19:20][INFO] Client listening
+[2026-05-29 12:19:21][INFO] Audio frame: len=640, rms=33.9, max=93
+[2026-05-29 12:19:22][INFO] Audio frame: len=640, rms=39.0, max=118
+[2026-05-29 12:19:23][INFO] VAD: speech detected, energy=129.9 (threshold=100)
+[2026-05-29 12:19:23][INFO] Audio frame: len=640, rms=30.4, max=81
+[2026-05-29 12:19:24][INFO] VAD: speech ended at 2160 ms
+[2026-05-29 12:19:24][INFO] ASR: starting recognition, buffer size=42880
+[2026-05-29 12:19:25][INFO] ASR result: 这段音频的转录文字是 '这怎么才能知道呢'
+[2026-05-29 12:19:25][INFO] ASR: result = '这段音频的转录文字是 '这怎么才能知道呢''
+[2026-05-29 12:19:25][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:19:25][INFO] ASR: 这段音频的转录文字是 '这怎么才能知道呢'
+[2026-05-29 12:19:25][INFO] Client thinking
+[2026-05-29 12:19:25][INFO] [Intent] continue_chat
+[2026-05-29 12:19:26][INFO] Client speaking
+[2026-05-29 12:19:27][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 12:19:27][INFO] Client disconnected
+[2026-05-29 12:19:34][ERROR] Edge TTS error: No audio was received. Please verify that your parameters are correct.
+[2026-05-29 12:29:18][INFO] Server stopped.
+[2026-05-29 12:29:18][INFO] Interrupted by user
+[2026-05-29 12:29:23][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 12:29:27][INFO] Client connected
+[2026-05-29 12:29:27][INFO] Authentication successful
+[2026-05-29 12:29:32][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 12:29:32][INFO] Registered function: robot_move
+[2026-05-29 12:29:32][INFO] Client idle, services reset
+[2026-05-29 12:29:36][INFO] Client speaking
+[2026-05-29 12:29:39][INFO] Client listening
+[2026-05-29 12:29:40][INFO] Audio frame: len=640, rms=19.0, max=61
+[2026-05-29 12:29:40][INFO] Audio frame: len=640, rms=21.6, max=54
+[2026-05-29 12:29:42][INFO] Audio frame: len=640, rms=23.0, max=56
+[2026-05-29 12:29:43][INFO] Audio frame: len=640, rms=19.7, max=60
+[2026-05-29 12:29:43][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:29:43][INFO] VAD: no speech
+[2026-05-29 12:29:43][INFO] Client idle, services reset
+[2026-05-29 12:29:48][INFO] Client speaking
+[2026-05-29 12:29:50][INFO] Client listening
+[2026-05-29 12:29:51][INFO] VAD: speech detected, energy=136.8 (threshold=100)
+[2026-05-29 12:29:52][INFO] Audio frame: len=640, rms=30.5, max=98
+[2026-05-29 12:29:53][INFO] Audio frame: len=640, rms=18.2, max=41
+[2026-05-29 12:29:54][INFO] Audio frame: len=640, rms=23.3, max=54
+[2026-05-29 12:29:55][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:29:55][INFO] VAD: no speech
+[2026-05-29 12:29:55][INFO] Client idle, services reset
+[2026-05-29 12:30:04][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 12:30:04][INFO] Client disconnected
+[2026-05-29 12:30:06][INFO] Server stopped.
+[2026-05-29 12:30:06][INFO] Interrupted by user
+[2026-05-29 12:36:06][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 12:36:46][INFO] Client connected
+[2026-05-29 12:36:46][INFO] Authentication successful
+[2026-05-29 12:36:51][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 12:36:51][INFO] Registered function: robot_move
+[2026-05-29 12:36:51][INFO] Client idle, services reset
+[2026-05-29 12:36:55][INFO] Client speaking
+[2026-05-29 12:36:57][INFO] Client listening
+[2026-05-29 12:36:58][INFO] Audio frame: len=640, rms=20.2, max=68
+[2026-05-29 12:36:59][INFO] Audio frame: len=640, rms=21.4, max=64
+[2026-05-29 12:37:00][INFO] Audio frame: len=640, rms=25.4, max=59
+[2026-05-29 12:37:01][INFO] Audio frame: len=640, rms=28.9, max=71
+[2026-05-29 12:37:01][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:37:01][INFO] VAD: no speech
+[2026-05-29 12:37:01][INFO] Client idle, services reset
+[2026-05-29 12:37:06][INFO] Client speaking
+[2026-05-29 12:37:09][INFO] Client listening
+[2026-05-29 12:37:10][INFO] Audio frame: len=640, rms=22.1, max=50
+[2026-05-29 12:37:11][INFO] Audio frame: len=640, rms=27.4, max=59
+[2026-05-29 12:37:12][INFO] Audio frame: len=640, rms=25.5, max=81
+[2026-05-29 12:37:12][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:37:12][INFO] VAD: no speech
+[2026-05-29 12:37:13][INFO] Client idle, services reset
+[2026-05-29 12:37:56][WARNING] Connection closed: no close frame received or sent
+[2026-05-29 12:37:56][INFO] Client disconnected
+[2026-05-29 12:39:01][INFO] Server stopped.
+[2026-05-29 12:39:01][INFO] Interrupted by user
+[2026-05-29 12:39:04][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-29 12:39:16][INFO] Client connected
+[2026-05-29 12:39:16][INFO] Authentication successful
+[2026-05-29 12:39:21][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-29 12:39:21][INFO] Registered function: robot_move
+[2026-05-29 12:39:21][INFO] Client idle, services reset
+[2026-05-29 12:39:29][INFO] Client speaking
+[2026-05-29 12:39:31][INFO] Client listening
+[2026-05-29 12:39:32][INFO] Audio frame: len=640, rms=23.1, max=68
+[2026-05-29 12:39:33][INFO] Audio frame: len=640, rms=28.2, max=71
+[2026-05-29 12:39:33][INFO] VAD: speech detected, energy=140.0 (threshold=100)
+[2026-05-29 12:39:34][INFO] Audio frame: len=640, rms=54.6, max=154
+[2026-05-29 12:39:34][INFO] VAD: speech ended at 2000 ms
+[2026-05-29 12:39:34][INFO] ASR: starting recognition, buffer size=40320
+[2026-05-29 12:39:35][INFO] ASR result: 你好
+[2026-05-29 12:39:35][INFO] ASR: result = '你好'
+[2026-05-29 12:39:35][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:39:35][INFO] ASR: 你好
+[2026-05-29 12:39:35][INFO] Client thinking
+[2026-05-29 12:39:35][INFO] [Intent] continue_chat
+[2026-05-29 12:39:37][INFO] Client speaking
+[2026-05-29 12:39:41][INFO] Client listening
+[2026-05-29 12:39:43][INFO] Audio frame: len=640, rms=30.1, max=90
+[2026-05-29 12:39:43][INFO] VAD: speech detected, energy=124.4 (threshold=100)
+[2026-05-29 12:39:44][INFO] Audio frame: len=640, rms=357.2, max=1028
+[2026-05-29 12:39:45][INFO] Audio frame: len=640, rms=30.6, max=98
+[2026-05-29 12:39:45][INFO] VAD: speech ended at 2040 ms
+[2026-05-29 12:39:45][INFO] ASR: starting recognition, buffer size=40960
+[2026-05-29 12:39:48][INFO] ASR result: 现在几点了
+[2026-05-29 12:39:48][INFO] ASR: result = '现在几点了'
+[2026-05-29 12:39:48][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:39:48][INFO] ASR: 现在几点了
+[2026-05-29 12:39:48][INFO] Client thinking
+[2026-05-29 12:39:48][INFO] [Intent] continue_chat
+[2026-05-29 12:39:50][INFO] Client speaking
+[2026-05-29 12:39:56][INFO] Client listening
+[2026-05-29 12:39:58][INFO] VAD: speech detected, energy=174.5 (threshold=100)
+[2026-05-29 12:39:58][INFO] Audio frame: len=640, rms=1273.9, max=7055
+[2026-05-29 12:39:59][INFO] Audio frame: len=640, rms=27.6, max=78
+[2026-05-29 12:39:59][INFO] VAD: speech ended at 1720 ms
+[2026-05-29 12:39:59][INFO] ASR: starting recognition, buffer size=35840
+[2026-05-29 12:40:00][INFO] ASR result: 你能帮我做什么
+[2026-05-29 12:40:00][INFO] ASR: result = '你能帮我做什么'
+[2026-05-29 12:40:00][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:40:00][INFO] ASR: 你能帮我做什么
+[2026-05-29 12:40:00][INFO] Client thinking
+[2026-05-29 12:40:00][INFO] [Intent] continue_chat
+[2026-05-29 12:40:02][INFO] Client speaking
+[2026-05-29 12:40:05][ERROR] Edge TTS error: No audio was received. Please verify that your parameters are correct.
+[2026-05-29 12:40:11][INFO] Client listening
+[2026-05-29 12:40:12][INFO] Audio frame: len=640, rms=26.3, max=70
+[2026-05-29 12:40:13][INFO] VAD: speech detected, energy=217.2 (threshold=100)
+[2026-05-29 12:40:14][INFO] Audio frame: len=640, rms=209.2, max=602
+[2026-05-29 12:40:14][INFO] Audio frame: len=640, rms=489.9, max=1550
+[2026-05-29 12:40:16][INFO] Audio frame: len=640, rms=39.0, max=107
+[2026-05-29 12:40:16][INFO] VAD: speech ended at 3440 ms
+[2026-05-29 12:40:16][INFO] ASR: starting recognition, buffer size=63360
+[2026-05-29 12:40:17][INFO] ASR result: 你现在跑的是什么模型
+[2026-05-29 12:40:17][INFO] ASR: result = '你现在跑的是什么模型'
+[2026-05-29 12:40:17][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:40:17][INFO] ASR: 你现在跑的是什么模型
+[2026-05-29 12:40:17][INFO] Client thinking
+[2026-05-29 12:40:17][INFO] [Intent] continue_chat
+[2026-05-29 12:40:19][INFO] Client speaking
+[2026-05-29 12:40:31][INFO] Client listening
+[2026-05-29 12:40:32][INFO] Audio frame: len=640, rms=33.7, max=91
+[2026-05-29 12:40:33][INFO] Audio frame: len=640, rms=25.0, max=72
+[2026-05-29 12:40:34][INFO] VAD: speech detected, energy=123.6 (threshold=100)
+[2026-05-29 12:40:34][INFO] Audio frame: len=640, rms=31.7, max=159
+[2026-05-29 12:40:35][INFO] Audio frame: len=640, rms=56.6, max=204
+[2026-05-29 12:40:36][INFO] VAD: speech ended at 3320 ms
+[2026-05-29 12:40:36][INFO] ASR: starting recognition, buffer size=61440
+[2026-05-29 12:40:36][INFO] ASR result: 这段语音的内容是：'谢谢大家'
+[2026-05-29 12:40:36][INFO] ASR: result = '这段语音的内容是：'谢谢大家''
+[2026-05-29 12:40:36][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:40:36][INFO] ASR: 这段语音的内容是：'谢谢大家'
+[2026-05-29 12:40:37][INFO] Client thinking
+[2026-05-29 12:40:37][INFO] [Intent] continue_chat
+[2026-05-29 12:40:39][INFO] Client speaking
+[2026-05-29 12:40:44][INFO] Client listening
+[2026-05-29 12:40:46][INFO] Audio frame: len=640, rms=29.7, max=78
+[2026-05-29 12:40:46][INFO] VAD: speech detected, energy=218.7 (threshold=100)
+[2026-05-29 12:40:47][INFO] Audio frame: len=640, rms=649.5, max=2198
+[2026-05-29 12:40:48][INFO] Audio frame: len=640, rms=39.8, max=90
+[2026-05-29 12:40:48][INFO] VAD: speech ended at 2600 ms
+[2026-05-29 12:40:48][INFO] ASR: starting recognition, buffer size=49920
+[2026-05-29 12:40:49][INFO] ASR result: 演讲含笑是什么意思
+[2026-05-29 12:40:49][INFO] ASR: result = '演讲含笑是什么意思'
+[2026-05-29 12:40:49][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:40:49][INFO] ASR: 演讲含笑是什么意思
+[2026-05-29 12:40:49][INFO] Client thinking
+[2026-05-29 12:40:50][INFO] [Intent] continue_chat
+[2026-05-29 12:40:51][INFO] Client speaking
+[2026-05-29 12:41:12][INFO] Client listening
+[2026-05-29 12:41:14][INFO] Audio frame: len=640, rms=35.5, max=108
+[2026-05-29 12:41:15][INFO] Audio frame: len=640, rms=31.4, max=103
+[2026-05-29 12:41:16][INFO] Audio frame: len=640, rms=33.1, max=98
+[2026-05-29 12:41:16][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:41:16][INFO] VAD: no speech
+[2026-05-29 12:41:16][INFO] Client idle, services reset
+[2026-05-29 12:41:25][INFO] Client speaking
+[2026-05-29 12:41:28][INFO] Client listening
+[2026-05-29 12:41:29][INFO] VAD: speech detected, energy=148.7 (threshold=100)
+[2026-05-29 12:41:29][INFO] Audio frame: len=640, rms=517.5, max=1833
+[2026-05-29 12:41:30][INFO] VAD: speech ended at 1160 ms
+[2026-05-29 12:41:30][INFO] ASR: starting recognition, buffer size=26880
+[2026-05-29 12:41:31][INFO] ASR result: 做几个表情
+[2026-05-29 12:41:31][INFO] ASR: result = '做几个表情'
+[2026-05-29 12:41:31][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:41:31][INFO] ASR: 做几个表情
+[2026-05-29 12:41:31][INFO] Client thinking
+[2026-05-29 12:41:31][INFO] [Intent] continue_chat
+[2026-05-29 12:41:33][INFO] Client speaking
+[2026-05-29 12:41:39][INFO] Client listening
+[2026-05-29 12:41:40][INFO] Audio frame: len=640, rms=33.6, max=87
+[2026-05-29 12:41:41][INFO] Audio frame: len=640, rms=30.4, max=90
+[2026-05-29 12:41:41][INFO] VAD: speech detected, energy=113.8 (threshold=100)
+[2026-05-29 12:41:42][INFO] Audio frame: len=640, rms=487.4, max=1505
+[2026-05-29 12:41:43][INFO] Audio frame: len=640, rms=349.1, max=1392
+[2026-05-29 12:41:44][INFO] VAD: speech ended at 3480 ms
+[2026-05-29 12:41:44][INFO] ASR: starting recognition, buffer size=64000
+[2026-05-29 12:41:45][INFO] ASR result: 给我展示一个带太阳镜的笑脸
+[2026-05-29 12:41:45][INFO] ASR: result = '给我展示一个带太阳镜的笑脸'
+[2026-05-29 12:41:45][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:41:45][INFO] ASR: 给我展示一个带太阳镜的笑脸
+[2026-05-29 12:41:45][INFO] Client thinking
+[2026-05-29 12:41:45][INFO] [Intent] continue_chat
+[2026-05-29 12:41:48][INFO] Client speaking
+[2026-05-29 12:41:52][INFO] Client listening
+[2026-05-29 12:41:53][INFO] Audio frame: len=640, rms=28.1, max=79
+[2026-05-29 12:41:54][INFO] Audio frame: len=640, rms=34.8, max=88
+[2026-05-29 12:41:55][INFO] Audio frame: len=640, rms=33.6, max=95
+[2026-05-29 12:41:56][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:41:56][INFO] VAD: no speech
+[2026-05-29 12:41:56][INFO] Client idle, services reset
+[2026-05-29 12:42:02][INFO] Client speaking
+[2026-05-29 12:42:04][INFO] Client listening
+[2026-05-29 12:42:05][INFO] Audio frame: len=640, rms=38.3, max=114
+[2026-05-29 12:42:06][INFO] Audio frame: len=640, rms=33.1, max=99
+[2026-05-29 12:42:07][INFO] Audio frame: len=640, rms=28.4, max=72
+[2026-05-29 12:42:08][INFO] Audio frame: len=640, rms=37.7, max=102
+[2026-05-29 12:42:08][INFO] VAD: no speech for 3040 ms
+[2026-05-29 12:42:08][INFO] VAD: no speech
+[2026-05-29 12:42:08][INFO] Client idle, services reset
+[2026-05-29 12:42:21][INFO] Client speaking
+[2026-05-29 12:42:24][INFO] Client listening
+[2026-05-29 12:42:25][INFO] VAD: speech detected, energy=219.8 (threshold=100)
+[2026-05-29 12:42:25][INFO] Audio frame: len=640, rms=450.9, max=1058
+[2026-05-29 12:42:26][INFO] VAD: speech ended at 1440 ms
+[2026-05-29 12:42:26][INFO] ASR: starting recognition, buffer size=31360
+[2026-05-29 12:42:27][INFO] ASR result: 你懂基金吗
+[2026-05-29 12:42:27][INFO] ASR: result = '你懂基金吗'
+[2026-05-29 12:42:27][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:42:27][INFO] ASR: 你懂基金吗
+[2026-05-29 12:42:27][INFO] Client thinking
+[2026-05-29 12:42:27][INFO] [Intent] continue_chat
+[2026-05-29 12:42:29][INFO] Client speaking
+[2026-05-29 12:42:34][INFO] Client listening
+[2026-05-29 12:42:35][INFO] Audio frame: len=640, rms=40.0, max=102
+[2026-05-29 12:42:36][INFO] VAD: speech detected, energy=106.8 (threshold=100)
+[2026-05-29 12:42:36][INFO] Audio frame: len=640, rms=38.9, max=96
+[2026-05-29 12:42:37][INFO] VAD: speech ended at 920 ms
+[2026-05-29 12:42:37][INFO] ASR: starting recognition, buffer size=23040
+[2026-05-29 12:42:37][INFO] ASR result: 好的。
+[2026-05-29 12:42:37][INFO] ASR: result = '好的。'
+[2026-05-29 12:42:37][INFO] 任务提交成功: chat_start_task
+[2026-05-29 12:42:37][INFO] ASR: 好的。
+[2026-05-29 12:42:37][INFO] Client thinking
+[2026-05-29 12:42:38][INFO] [Intent] continue_chat
+[2026-05-29 12:42:40][INFO] Client speaking
+[2026-05-29 12:42:40][INFO] Client disconnected
+[2026-05-29 12:42:40][INFO] Server stopped.
+[2026-05-29 12:42:40][INFO] Interrupted by user
+[2026-05-29 12:42:41][ERROR] Edge TTS error: No audio was received. Please verify that your parameters are correct.

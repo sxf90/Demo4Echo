@@ -27,6 +27,9 @@ typedef enum {
 // 创建并初始化Application对象
 void* create_aichat_app(const char* address, int port, const char* token, const char* deviceId, const char* aliyun_api_key, int protocolVersion, int sample_rate, int channels, int frame_duration);
 
+// 从配置文件创建Application对象
+void* create_aichat_app_from_config(const char* config_path);
+
 // 运行Application对象
 void run_aichat_app(void* app_ptr);
 

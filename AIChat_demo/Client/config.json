@@ -1,0 +1,16 @@
+{
+    "mode": "server-lite",
+    "server": {
+        "address": "192.168.1.100",
+        "port": 8000,
+        "token": "123456"
+    },
+    "device_id": "00:11:22:33:44:55",
+    "api_key": "",
+    "protocol_version": 2,
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "frame_duration": 40
+    }
+}

@@ -1,0 +1,151 @@
+[2026-05-25 21:39:30][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:42:04][INFO] Server stopped.
+[2026-05-25 21:42:04][INFO] Interrupted by user
+[2026-05-25 21:46:46][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:47:56][INFO] Server stopped.
+[2026-05-25 21:47:56][INFO] Interrupted by user
+[2026-05-25 21:48:00][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:48:14][INFO] Client connected
+[2026-05-25 21:48:14][INFO] Client disconnected
+[2026-05-25 21:48:19][INFO] Client connected
+[2026-05-25 21:48:19][INFO] Client disconnected
+[2026-05-25 21:49:16][INFO] Server stopped.
+[2026-05-25 21:49:16][INFO] Interrupted by user
+[2026-05-25 21:49:23][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:49:31][INFO] Client connected
+[2026-05-25 21:49:31][INFO] Authentication successful
+[2026-05-25 21:49:36][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 21:49:36][INFO] Registered function: robot_move
+[2026-05-25 21:49:36][INFO] Client idle, services reset
+[2026-05-25 21:49:44][INFO] Client speaking
+[2026-05-25 21:49:47][INFO] Client listening
+[2026-05-25 21:49:51][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:49:51][INFO] VAD: no speech
+[2026-05-25 21:49:52][INFO] Client idle, services reset
+[2026-05-25 21:49:58][INFO] Client speaking
+[2026-05-25 21:50:00][INFO] Client listening
+[2026-05-25 21:50:04][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:50:04][INFO] VAD: no speech
+[2026-05-25 21:50:04][INFO] Client idle, services reset
+[2026-05-25 21:50:12][INFO] Client speaking
+[2026-05-25 21:50:14][INFO] Client listening
+[2026-05-25 21:50:18][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:50:18][INFO] VAD: no speech
+[2026-05-25 21:50:18][INFO] Client idle, services reset
+[2026-05-25 21:50:22][INFO] Client speaking
+[2026-05-25 21:50:24][INFO] Client listening
+[2026-05-25 21:50:28][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:50:28][INFO] VAD: no speech
+[2026-05-25 21:50:28][INFO] Client idle, services reset
+[2026-05-25 21:50:48][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 21:50:48][INFO] Client disconnected
+[2026-05-25 21:51:05][INFO] Server stopped.
+[2026-05-25 21:51:05][INFO] Interrupted by user
+[2026-05-25 21:53:17][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:53:26][INFO] Client connected
+[2026-05-25 21:53:26][INFO] Authentication successful
+[2026-05-25 21:53:31][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 21:53:31][INFO] Registered function: robot_move
+[2026-05-25 21:53:31][INFO] Client idle, services reset
+[2026-05-25 21:53:34][INFO] Client speaking
+[2026-05-25 21:53:37][INFO] Client listening
+[2026-05-25 21:53:40][INFO] VAD: speech detected, energy=142.7 (threshold=100)
+[2026-05-25 21:53:41][INFO] VAD: speech ended at 3120 ms
+[2026-05-25 21:53:41][ERROR] ASR exception: Recognition.__init__() missing 1 required positional argument: 'callback'
+[2026-05-25 21:53:41][INFO] Client idle, services reset
+[2026-05-25 21:53:48][INFO] Client speaking
+[2026-05-25 21:53:51][INFO] Client listening
+[2026-05-25 21:53:52][INFO] VAD: speech detected, energy=382.2 (threshold=100)
+[2026-05-25 21:53:54][INFO] VAD: speech detected, energy=203.8 (threshold=100)
+[2026-05-25 21:53:56][INFO] VAD: speech ended at 2920 ms
+[2026-05-25 21:53:56][ERROR] ASR exception: Recognition.__init__() missing 1 required positional argument: 'callback'
+[2026-05-25 21:53:56][INFO] Client idle, services reset
+[2026-05-25 21:54:24][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 21:54:24][INFO] Client disconnected
+[2026-05-25 21:57:10][INFO] Server stopped.
+[2026-05-25 21:57:10][INFO] Interrupted by user
+[2026-05-25 21:57:14][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:57:25][INFO] Client connected
+[2026-05-25 21:57:25][INFO] Authentication successful
+[2026-05-25 21:57:30][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 21:57:30][INFO] Registered function: robot_move
+[2026-05-25 21:57:30][INFO] Client idle, services reset
+[2026-05-25 21:58:00][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 21:58:00][INFO] Client disconnected
+[2026-05-25 21:58:54][INFO] Server stopped.
+[2026-05-25 21:58:54][INFO] Interrupted by user
+[2026-05-25 21:58:59][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 21:59:05][INFO] Client connected
+[2026-05-25 21:59:05][INFO] Authentication successful
+[2026-05-25 21:59:10][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 21:59:10][INFO] Registered function: robot_move
+[2026-05-25 21:59:10][INFO] Client idle, services reset
+[2026-05-25 21:59:22][INFO] Client speaking
+[2026-05-25 21:59:24][INFO] Client listening
+[2026-05-25 21:59:28][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:59:28][INFO] VAD: no speech
+[2026-05-25 21:59:28][INFO] Client idle, services reset
+[2026-05-25 21:59:43][INFO] Client speaking
+[2026-05-25 21:59:45][INFO] Client listening
+[2026-05-25 21:59:49][INFO] VAD: no speech for 3040 ms
+[2026-05-25 21:59:49][INFO] VAD: no speech
+[2026-05-25 21:59:49][INFO] Client idle, services reset
+[2026-05-25 22:00:08][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 22:00:08][INFO] Client disconnected
+[2026-05-25 22:01:43][INFO] Server stopped.
+[2026-05-25 22:01:43][INFO] Interrupted by user
+[2026-05-25 22:01:59][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 22:02:19][INFO] Client connected
+[2026-05-25 22:02:19][INFO] Authentication successful
+[2026-05-25 22:02:24][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 22:02:25][INFO] Registered function: robot_move
+[2026-05-25 22:02:25][INFO] Client idle, services reset
+[2026-05-25 22:02:38][INFO] Client speaking
+[2026-05-25 22:02:40][INFO] Client listening
+[2026-05-25 22:02:41][INFO] Audio frame: len=640, rms=19.8, max=61
+[2026-05-25 22:02:42][INFO] Audio frame: len=640, rms=25.4, max=72
+[2026-05-25 22:02:43][INFO] Audio frame: len=640, rms=24.9, max=72
+[2026-05-25 22:02:44][INFO] Audio frame: len=640, rms=21.5, max=63
+[2026-05-25 22:02:44][INFO] VAD: no speech for 3040 ms
+[2026-05-25 22:02:44][INFO] VAD: no speech
+[2026-05-25 22:02:45][INFO] Client idle, services reset
+[2026-05-25 22:03:05][INFO] Client speaking
+[2026-05-25 22:03:07][INFO] Client listening
+[2026-05-25 22:03:09][INFO] Audio frame: len=640, rms=22.8, max=67
+[2026-05-25 22:03:09][INFO] VAD: speech detected, energy=237.3 (threshold=100)
+[2026-05-25 22:03:10][INFO] Audio frame: len=640, rms=25.1, max=75
+[2026-05-25 22:03:10][INFO] VAD: speech ended at 1840 ms
+[2026-05-25 22:03:10][WARNING] Recognition API failed: Recognition.call() missing 2 required positional arguments: 'self' and 'file', trying alternative...
+[2026-05-25 22:03:20][ERROR] ASR fallback error: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/audio/asr/transcription (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='172.29.80.1', port=7897) at 0x70f024bacad0>, 'Connection to 172.29.80.1 timed out. (connect timeout=10)')))
+[2026-05-25 22:03:20][INFO] Client idle, services reset
+[2026-05-25 22:03:41][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 22:03:41][INFO] Client disconnected
+[2026-05-25 22:03:44][INFO] Server stopped.
+[2026-05-25 22:03:44][INFO] Interrupted by user
+[2026-05-25 22:04:49][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 22:04:58][INFO] Client connected
+[2026-05-25 22:04:58][INFO] Authentication successful
+[2026-05-25 22:05:03][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 22:05:03][INFO] Registered function: robot_move
+[2026-05-25 22:05:03][INFO] Client idle, services reset
+[2026-05-25 22:05:50][INFO] Client disconnected
+[2026-05-25 22:05:50][INFO] Server stopped.
+[2026-05-25 22:05:50][INFO] Interrupted by user
+[2026-05-25 22:09:56][INFO] Server-Lite started on 0.0.0.0:8000
+[2026-05-25 22:11:14][INFO] Client connected
+[2026-05-25 22:11:14][INFO] Authentication successful
+[2026-05-25 22:11:19][INFO] Hello message: {'format': 'opus', 'sample_rate': 16000, 'channels': 1, 'frame_duration': 40}
+[2026-05-25 22:11:19][INFO] Registered function: robot_move
+[2026-05-25 22:11:19][INFO] Client idle, services reset
+[2026-05-25 22:11:24][INFO] Client speaking
+[2026-05-25 22:11:27][INFO] Client listening
+[2026-05-25 22:11:28][INFO] Audio frame: len=640, rms=19.5, max=68
+[2026-05-25 22:11:29][INFO] Audio frame: len=640, rms=23.0, max=73
+[2026-05-25 22:11:30][INFO] Audio frame: len=640, rms=22.0, max=60
+[2026-05-25 22:11:30][INFO] Audio frame: len=640, rms=22.5, max=66
+[2026-05-25 22:11:30][INFO] VAD: no speech for 3040 ms
+[2026-05-25 22:11:30][INFO] VAD: no speech
+[2026-05-25 22:11:31][INFO] Client idle, services reset
+[2026-05-25 22:12:06][WARNING] Connection closed: no close frame received or sent
+[2026-05-25 22:12:06][INFO] Client disconnected
+[2026-05-25 22:15:42][INFO] Interrupted by user

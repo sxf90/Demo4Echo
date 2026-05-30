@@ -1,5 +1,6 @@
 #include "AIchat_c_interface.h"
 #include "../Application/Application.h"
+#include <fstream>
 #ifdef __arm__
 #include <json/json.h>
 #else
@@ -11,6 +12,51 @@ extern "C" {
 // 创建并初始化Application对象
 void* create_aichat_app(const char* address, int port, const char* token, const char* deviceId, const char* aliyun_api_key, int protocolVersion, int sample_rate, int channels, int frame_duration) {
     auto* app = new Application(std::string(address), port, std::string(token), std::string(deviceId), std::string(aliyun_api_key), protocolVersion, sample_rate, channels, frame_duration);
+    return static_cast<void*>(app);
+}
+
+// 从配置文件创建Application对象
+void* create_aichat_app_from_config(const char* config_path) {
+    std::ifstream file(config_path);
+    if (!file.is_open()) {
+        return nullptr;
+    }
+
+    Json::Value root;
+    Json::Reader reader;
+    if (!reader.parse(file, root)) {
+        return nullptr;
+    }
+
+    std::string address = "192.168.1.100";
+    int port = 8000;
+    std::string token = "123456";
+    std::string deviceId = "00:11:22:33:44:55";
+    std::string api_key = "";
+    int protocolVersion = 2;
+    int sample_rate = 16000;
+    int channels = 1;
+    int frame_duration = 40;
+
+    if (root.isMember("server") && root["server"].isObject()) {
+        const Json::Value& server = root["server"];
+        address = server.get("address", address).asString();
+        port = server.get("port", port).asInt();
+        token = server.get("token", token).asString();
+    }
+    deviceId = root.get("device_id", deviceId).asString();
+    api_key = root.get("api_key", api_key).asString();
+    protocolVersion = root.get("protocol_version", protocolVersion).asInt();
+
+    if (root.isMember("audio") && root["audio"].isObject()) {
+        const Json::Value& audio = root["audio"];
+        sample_rate = audio.get("sample_rate", sample_rate).asInt();
+        channels = audio.get("channels", channels).asInt();
+        frame_duration = audio.get("frame_duration", frame_duration).asInt();
+    }
+
+    auto* app = new Application(address, port, token, deviceId, api_key,
+                                protocolVersion, sample_rate, channels, frame_duration);
     return static_cast<void*>(app);
 }
 
